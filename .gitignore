@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.Python
+.pytest_cache/
+.mypy_cache/
+
+# Checkpoints, results, logs
+checkpoints/
+test_results/
+results/
+result_long_term_forecast.txt
+*.npy
+*.pth
+*.ckpt
+*.log
+
+# Data files
+dataset/
+*.csv
+*.h5
+*.parquet
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*~
+
+# Virtualenv
+.venv/
+venv/
+env/
